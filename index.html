@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Call of Duty: Black Ops 2 - Plutonium Client</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-section">
+                <h1 class="game-title">CALL OF DUTY</h1>
+                <h2 class="game-subtitle">BLACK OPS II</h2>
+                <div class="plutonium-badge">PLUTONIUM</div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="game-modes">
+                <div class="mode-card multiplayer" data-mode="mp">
+                    <div class="mode-icon">🎯</div>
+                    <h3>MULTIPLAYER</h3>
+                    <p>Join online battles with custom servers and enhanced features</p>
+                    <button class="launch-btn" data-exe="t6mp.exe">LAUNCH MULTIPLAYER</button>
+                </div>
+
+                <div class="mode-card zombies" data-mode="zm">
+                    <div class="mode-icon">🧟</div>
+                    <h3>ZOMBIES</h3>
+                    <p>Survive the undead hordes in classic zombie maps</p>
+                    <button class="launch-btn" data-exe="t6zm.exe">LAUNCH ZOMBIES</button>
+                </div>
+            </div>
+
+            <div class="settings-panel">
+                <h3>Game Settings</h3>
+                <div class="setting-group">
+                    <label for="resolution">Resolution:</label>
+                    <select id="resolution">
+                        <option value="1920x1080">1920x1080</option>
+                        <option value="1680x1050">1680x1050</option>
+                        <option value="1600x900">1600x900</option>
+                        <option value="1440x900">1440x900</option>
+                        <option value="1366x768">1366x768</option>
+                        <option value="1280x720">1280x720</option>
+                    </select>
+                </div>
+
+                <div class="setting-group">
+                    <label for="windowed">Display Mode:</label>
+                    <select id="windowed">
+                        <option value="false">Fullscreen</option>
+                        <option value="true">Windowed</option>
+                    </select>
+                </div>
+
+                <div class="setting-group">
+                    <label for="fps">Max FPS:</label>
+                    <select id="fps">
+                        <option value="0">Unlimited</option>
+                        <option value="60">60 FPS</option>
+                        <option value="120">120 FPS</option>
+                        <option value="144">144 FPS</option>
+                        <option value="240">240 FPS</option>
+                    </select>
+                </div>
+
+                <div class="setting-group checkbox-group">
+                    <label for="console" class="checkbox-label">
+                        <input type="checkbox" id="console">
+                        <span class="checkbox-custom"></span>Enable Developer Console
+                    </label>
+                </div>
+            </div>
+
+            <div class="status-panel">
+                <div class="status-indicator" id="status">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Ready to Launch</span>
+                </div>
+                <div class="game-path">
+                    <strong>Game Path:</strong> <span id="gamePath">D:\Games\pluto_t6_full_game</span>
+                    <button id="changePathBtn" class="change-path-btn">Change Path</button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-links">
+                <a href="#" id="openGameFolder">Open Game Folder</a>
+                <a href="#" id="aboutBtn">About</a>
+            </div>
+        </footer>
+    </div>
+
+    <div class="modal" id="pathModal">
+        <div class="modal-content">
+            <h3>Select Game Directory</h3>
+            <input type="text" id="pathInput" placeholder="Enter path to game directory">
+            <div class="modal-buttons">
+                <button id="browsePath">Browse</button>
+                <button id="savePath">Save</button>
+                <button id="cancelPath">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="aboutModal">
+        <div class="modal-content">
+            <h3>About Plutonium T6 Client</h3>
+            <p>Custom launcher for Call of Duty: Black Ops 2 Plutonium</p>
+            <p>Version: 1.0.0</p>
+            <p>This launcher provides an easy way to start your Black Ops 2 game modes with custom settings.</p>
+            <button id="closeAbout">Close</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
